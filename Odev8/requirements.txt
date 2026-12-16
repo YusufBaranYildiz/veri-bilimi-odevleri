@@ -1,0 +1,11 @@
+# Streamlit uygulamaları
+streamlit>=1.45
+numpy
+pandas
+Pillow
+plotly
+
+# Görsel özellik çıkarma, benzerlik arama ve model yükleme
+tensorflow>=2.16
+scikit-learn
+huggingface_hub

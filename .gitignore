@@ -1,0 +1,52 @@
+# Python ve Jupyter çalışma dosyaları
+**/__pycache__/
+**/*.py[cod]
+**/.ipynb_checkpoints/
+**/.git/
+**/.DS_Store
+**/Thumbs.db
+**/.venv/
+**/venv/
+**/.env
+**/.env.*
+**/secrets.toml
+
+# Veri setleri ve tablo dosyaları
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.json
+*.parquet
+*.feather
+*.table
+*.data
+
+# Model ağırlıkları, özellik dosyaları ve veritabanları
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.gz
+*.mp3
+*.wav
+
+# Büyük yerel klasörler ve üretilen çıktılar
+Odev8/cell_images/cell_images/
+Odev8/fashion/images/
+Odev8/parcalar/
+Odev8/catboost_info/
+Odev8/bana_her_sey_yakisir/
+Odev*/catboost_info/
+Odev*/submission*.csv
